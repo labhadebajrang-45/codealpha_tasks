@@ -1,0 +1,12 @@
+{
+  "selected_model": "Decision Tree",
+  "features": [
+    "annual_income",
+    "monthly_debt",
+    "payment_history_score",
+    "credit_utilization",
+    "account_age_years",
+    "recent_late_payments",
+    "debt_to_income_ratio"
+  ]
+}
